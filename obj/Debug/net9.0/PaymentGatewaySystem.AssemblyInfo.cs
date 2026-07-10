@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PaymentGatewaySystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+085fcbd2faa6a7ca0ed8a535b2666c58db9d7ceb")]
 [assembly: System.Reflection.AssemblyProductAttribute("PaymentGatewaySystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PaymentGatewaySystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
