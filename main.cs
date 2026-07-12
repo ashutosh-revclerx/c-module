@@ -15,7 +15,8 @@ class Program
             Console.WriteLine("=== Assignment Menu ===");
             Console.WriteLine("1. Payment Gateway");
             Console.WriteLine("2. Generic Classes");
-            Console.WriteLine("3. Exit");
+            Console.WriteLine("3. Student Management System");
+            Console.WriteLine("4. Exit");
 
             string choice = ReadRequired("Choose an assignment: ");
 
@@ -28,10 +29,13 @@ class Program
                     GenericClasses.Run();
                     break;
                 case "3":
+                    StudentManagement.Run();
+                    break;
+                case "4":
                     running = false;
                     break;
                 default:
-                    Console.WriteLine("Invalid option. Please choose 1 to 3.");
+                    Console.WriteLine("Invalid option. Please choose 1 to 4.");
                     break;
             }
         }
