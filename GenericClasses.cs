@@ -47,7 +47,7 @@ class GenericPair<TFirst, TSecond>
     }
 }
 
-static class Assignment2
+static class GenericClasses
 {
     public static void Run()
     {
@@ -56,7 +56,7 @@ static class Assignment2
         while (running)
         {
             Console.WriteLine();
-            Console.WriteLine("=== Assignment 2: Generic Classes ===");
+            Console.WriteLine("=== Generic Classes ===");
             Console.WriteLine("1. GenericContainer<int>");
             Console.WriteLine("2. GenericContainer<string>");
             Console.WriteLine("3. GenericPair<string, decimal>");

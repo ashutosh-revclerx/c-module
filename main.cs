@@ -13,8 +13,8 @@ class Program
         {
             Console.WriteLine();
             Console.WriteLine("=== Assignment Menu ===");
-            Console.WriteLine("1. Assignment 1 - Payment Gateway");
-            Console.WriteLine("2. Assignment 2 - Generic Classes");
+            Console.WriteLine("1. Payment Gateway");
+            Console.WriteLine("2. Generic Classes");
             Console.WriteLine("3. Exit");
 
             string choice = ReadRequired("Choose an assignment: ");
@@ -22,10 +22,10 @@ class Program
             switch (choice)
             {
                 case "1":
-                    Assignment1.Run();
+                    PaymentGateway.Run();
                     break;
                 case "2":
-                    Assignment2.Run();
+                    GenericClasses.Run();
                     break;
                 case "3":
                     running = false;

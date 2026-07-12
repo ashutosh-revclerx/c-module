@@ -120,7 +120,7 @@ class WalletPayment : PaymentMethod
     }
 }
 
-static class Assignment1
+static class PaymentGateway
 {
     private static readonly Customer[] Users = new Customer[20];
     private static readonly PaymentMethod[] PaymentMethods = { new CardPayment(), new UpiPayment(), new WalletPayment() };
@@ -136,7 +136,7 @@ static class Assignment1
         while (running)
         {
             Console.WriteLine();
-            Console.WriteLine("=== Assignment 1: Console Payment Gateway ===");
+            Console.WriteLine("=== Payment Gateway ===");
             Console.WriteLine("1. Register User");
             Console.WriteLine("2. Login");
             Console.WriteLine("3. Select Currency");
