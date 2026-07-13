@@ -5,6 +5,7 @@ This project contains simple console-based C# assignments:
 - Payment Gateway
 - Generic Classes
 - Student Management System
+- Calculator
 
 ## How to Run
 
@@ -20,6 +21,7 @@ This project contains simple console-based C# assignments:
 - Payment Gateway: basic console payment flow
 - Generic Classes: simple generic container and pair examples
 - Student Management System: add, view, delete, and update student marks
+- Calculator: simple operations using method overloading
 
 ## Notes
 
