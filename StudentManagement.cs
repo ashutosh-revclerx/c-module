@@ -4,35 +4,21 @@ using System.Collections.Generic;
 
 namespace Main1;
 
-class Person
+class Student
 {
     public string Name { get; set; }
     public int Age { get; set; }
-
-    public Person(string name, int age)
-    {
-        Name = name;
-        Age = age;
-    }
-
-    public virtual void ShowDetails()
-    {
-        Console.WriteLine($"Name: {Name}");
-        Console.WriteLine($"Age: {Age}");
-    }
-}
-
-class Student : Person
-{
     public int RollNumber { get; set; }
     public Dictionary<string, decimal> Marks { get; } = new();
 
-    public Student(string name, int age, int rollNumber) : base(name, age)
+    public Student(string name, int age, int rollNumber)
     {
+        Name = name;
+        Age = age;
         RollNumber = rollNumber;
     }
 
-    public override void ShowDetails()
+    public void ShowDetails()
     {
         Console.WriteLine($"Roll Number: {RollNumber}");
         Console.WriteLine($"Name: {Name}");
@@ -252,3 +238,5 @@ static class StudentManagement
         }
     }
 }
+
+
