@@ -6,6 +6,7 @@ This repository contains beginner-friendly C# console applications.
 
 - `payment_system` - Payment gateway system with registration, login, validation, currency conversion, and payment methods.
 - `student` - Student record management system for adding, viewing, and searching students.
+- `calculator` - Simple calculator with addition, subtraction, multiplication, division, modulus, and exponentiation.
 
 ## Requirements
 
@@ -31,6 +32,13 @@ Run the student system:
 
 ```powershell
 cd student
+dotnet run
+```
+
+Run the calculator:
+
+```powershell
+cd calculator
 dotnet run
 ```
 
